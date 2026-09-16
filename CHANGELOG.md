@@ -139,11 +139,11 @@ TODO:
 
 ### 2025-09-29 - Redoing infrastructure
 
-Redoing entire project's infrastructure along the lines of ``pythonic-fp``.
+Redoing entire project's infrastructure along the lines of `pythonic-fp`.
 
 - update code
   - no code changes needed for updated version of Pythonic FP
-  - removed all ``from __future__ import annotation`` from the code
+  - removed all `from __future__ import annotation` from the code
     - made the necessary typing changes to accomplish this
     - should not require a bump in major version
 - created a Sphinx based homepage for the overall Boring Math effort
@@ -155,7 +155,7 @@ Redoing entire project's infrastructure along the lines of ``pythonic-fp``.
 
 ### 2025-08-04 - PyPI Boring Math release 1.1.3
 
-I created a separate CHANGELOG for the ``boring_math.special_functions``
+I created a separate CHANGELOG for the `boring_math.special_functions`
 package. It is in Markdown format. The entire Boring Math effort and
 the special functions package will share the same version number.
 
@@ -217,13 +217,13 @@ completed, I plan to archive my PyPI and GitHub dtools namespace repos.
 
 ### 2025-04-22 - Renamed repo
 
-This project is a collection of PyPI namespace projects all under the ``bm``
-namespace name. Did not realize at the time that the ``bm`` name was already
+This project is a collection of PyPI namespace projects all under the `bm`
+namespace name. Did not realize at the time that the `bm` name was already
 taken on PyPI.
 
-- renamed ``grscheller/boring-math-docs`` GitHub repo to ``grscheller/bm-docs`` 
+- renamed `grscheller/boring-math-docs` GitHub repo to `grscheller/bm-docs` 
 - created this CHANGELOG.md file
 - is not associated with
-  - either the ``https://pypi.org/project/bm`` PyPI project
-  - or the ``https://github.com/cym13/bookmark`` GitHub repo
+  - either the `https://pypi.org/project/bm` PyPI project
+  - or the `https://github.com/cym13/bookmark` GitHub repo
 
