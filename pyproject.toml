@@ -7,7 +7,7 @@ name = "boring-math"
 version = "3.1.0"
 description = "Boring Math homepage - for packagers/forkers."
 readme = "README.md"
-requires-python = ">=3.12"  # syntactic floor: known to SyntaxError below this
+requires-python = ">=3.13"  # syntactic floor: known to SyntaxError below this
 authors = [
   { name = "Geoffrey R. Scheller", email = "geoffrey@scheller.com" },
 ]
@@ -17,10 +17,11 @@ keywords = [
 ]
 classifiers = [
   "Development Status :: 3 - Alpha",
+  "Framework :: Pytest",
   "Intended Audience :: Education",
   "License :: OSI Approved :: Apache Software License",
   "Operating System :: OS Independent",
-  "Programming Language :: Python :: 3.14",  # only versions which have past pytest
+  "Programming Language :: Python :: 3.14",  # tested: pytest test suite successful
   "Typing :: Typed",
 ]
 dependencies = []
@@ -49,14 +50,14 @@ test = [
   "boring-math-special-functions",
 ]
 
+[tool.flit.module]
+name = "boring_math.homepage"
+
 [tool.flit.sdist]
 exclude = [
   "docs/",
   "tests/",
 ]
-
-[tool.flit.module]
-name = "boring_math.homepage"
 
 [tool.pytest]
 addopts = ["-ra"]
