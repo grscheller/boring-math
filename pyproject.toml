@@ -7,7 +7,7 @@ name = "boring-math"
 version = "3.1.0"
 description = "Boring Math homepage - for packagers/forkers."
 readme = "README.md"
-requires-python = ">=3.13"  # syntactic floor: known to SyntaxError below this
+requires-python = ">=3.14"  # floor: PEP 649/749 deferred annotations — class-level self-reference NameErrors on <3.14
 authors = [
   { name = "Geoffrey R. Scheller", email = "geoffrey@scheller.com" },
 ]
