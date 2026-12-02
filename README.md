@@ -35,10 +35,10 @@ Copyright (c) 2016-2026 Geoffrey R. Scheller. Licensed under the Apache
 License, Version 2.0. See the LICENSE file for details.
 
 
-[101]: https://grscheller.github.io/boring-math/projects/abstract_algebra.html
-[102]: https://grscheller.github.io/boring-math/projects/combinatorics.html
-[103]: https://grscheller.github.io/boring-math/projects/number_theory.html
-[104]: https://grscheller.github.io/boring-math/projects/probability_distributions.html
-[105]: https://grscheller.github.io/boring-math/projects/pythagorean_triples.html
-[106]: https://grscheller.github.io/boring-math/projects/recursive_functions.html
-[107]: https://grscheller.github.io/boring-math/projects/special_functions.html
+[101]: https://grscheller.github.io/boring-math-abstract-algebra/
+[102]: https://grscheller.github.io/boring-math-combinatorics/
+[103]: https://grscheller.github.io/boring-math-number-theory/
+[104]: https://grscheller.github.io/boring-math-probability-distributions/
+[105]: https://grscheller.github.io/boring-math-pythagorean-triples/
+[106]: https://grscheller.github.io/boring-math-recursive-functions/
+[107]: https://grscheller.github.io/boring-math-special-functions/

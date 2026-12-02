@@ -4,8 +4,8 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "boring-math"
-version = "3.1.0"
-description = "Boring Math homepage - for packagers/forkers."
+version = "5.0.0"
+description = "Boring Math homepage and integration testing - for packagers/forkers."
 readme = "README.md"
 requires-python = ">=3.14"  # floor: PEP 649/749 deferred annotations — class-level self-reference NameErrors on <3.14
 authors = [
@@ -36,18 +36,15 @@ docs = [
   "furo>=2025.12.19",
   "sphinx>=9.1",
 ]
-pub = [
-  "flit",
-]
 test = [
   "pytest>=8.4.1",
-  "boring-math-abstract-algebra",
-  "boring-math-combinatorics",
-  "boring-math-number-theory",
-  "boring-math-probability-distributions",
-  "boring-math-pythagorean-triples",
-  "boring-math-recursive-functions",
-  "boring-math-special-functions",
+  "boring-math-abstract-algebra>=5.0.0,<6",
+  "boring-math-combinatorics>=5.0.0,<6",
+  "boring-math-number-theory>=5.0.0,<6",
+  "boring-math-probability-distributions>=5.0.0,<6",
+  "boring-math-pythagorean-triples>=5.0.0,<6",
+  "boring-math-recursive-functions>=5.0.0,<6",
+  "boring-math-special-functions>=5.1.0,<6",
 ]
 
 [tool.flit.module]
@@ -57,6 +54,11 @@ name = "boring_math.homepage"
 exclude = [
   "docs/",
   "tests/",
+  "**/.mypy_cache/",
+  "**/.ruff_cache/",
+  "**/.pytest_cache/",
+  "**/__pycache__/",
+  "**/.dmypy.json",
 ]
 
 [tool.pytest]
@@ -68,9 +70,14 @@ testpaths = ["tests/"]
 explicit_package_bases = true
 local_partial_types = true
 namespace_packages = true
+strict = true
 warn_redundant_casts = true
 warn_return_any = true
 warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = ["tests.*"]
+strict_equality = false
 
 [tool.ruff]
 target-version = "py314"
@@ -90,3 +97,12 @@ docstring-quotes = "double"
 [tool.ruff.format]
 quote-style = "single"
 docstring-code-line-length = 72
+
+[tool.uv.sources]
+boring-math-abstract-algebra = { path = "../boring-math-abstract-algebra", editable = true }
+boring-math-combinatorics = { path = "../boring-math-combinatorics", editable = true }
+boring-math-number-theory = { path = "../boring-math-number-theory", editable = true }
+boring-math-probability-distributions = { path = "../boring-math-probability-distributions", editable = true }
+boring-math-pythagorean-triples = { path = "../boring-math-pythagorean-triples", editable = true }
+boring-math-recursive-functions = { path = "../boring-math-recursive-functions", editable = true }
+boring-math-special-functions = { path = "../boring-math-special-functions", editable = true }

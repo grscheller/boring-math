@@ -1,32 +1,43 @@
-# Configuration file for the Sphinx documentation builder.
-#
-# Update Release string to agree with boring-math/pyproject.toml
-# before a PyPI release.
-#
+# Sphinx conf.py configuration file
 
-project = 'Boring Math'
-copyright = '2016-2026, Geoffrey R. Scheller'
+from importlib.metadata import version as installed_version
+
+# -- Project information -----------------------------------------------
+
+project = 'Boring Math - homepage'
 author = 'Geoffrey R. Scheller'
-release = '3.0.1'
+copyright = f'2016-2026, {author}'
+release = installed_version('boring-math')
+
+# -- General configuration ---------------------------------------------
 
 extensions = [
     'sphinx.ext.autodoc',
     'sphinx.ext.graphviz',
 ]
 
-autodoc_member_order = 'bysource'
-autoclass_content = 'both'
-
 templates_path = ['_templates']
-exclude_patterns: list[str] = []
 
-html_theme_options = {
-    'light_css_variables': {
-        'color-link--visited': 'var(--color-link)',
-    },
-    'dark_css_variables': {
-        'color-link--visited': 'var(--color-link)',
-    },
+graphviz_output_format = 'svg'
+
+# -- Autodoc -----------------------------------------------------------
+
+autodoc_default_options = {
+    'members': True,
+    'special-members': True,
+    'show-inheritance': True,
 }
+autodoc_member_order = 'bysource'
+autodoc_class_signature = 'separated'
+autodoc_docstring_signature = False
+autodoc_preserve_defaults = True
+
+# -- HTML output -------------------------------------------------------
+
+html_title = f'{project} {release}'
 html_theme = 'furo'
+html_theme_options = {
+    'light_css_variables': {'color-link--visited': 'var(--color-link)'},
+    'dark_css_variables': {'color-link--visited': 'var(--color-link)'},
+}
 html_static_path = ['_static']

@@ -1,5 +1,5 @@
-Boring Math
-===========
+Daddy's Boring Math Projects
+============================
 
 .. automodule:: boring_math.homepage.intro
     :no-members:
@@ -13,14 +13,19 @@ Boring Math
     self
 
 .. toctree::
-    :caption: Boring Math
-    :maxdepth: 1
+    :caption: Boring Math Projects
+    :hidden:
 
-    description
-    development
+    abstract-algebra <https://grscheller.github.io/boring-math-abstract-algebra/>
+    combinatorics <https://grscheller.github.io/boring-math-combinatorics/>
+    number-theory <https://grscheller.github.io/boring-math-number-theory/>
+    probability-distributions <https://grscheller.github.io/boring-math-probability-distributions/>
+    pythagorean-triples <https://grscheller.github.io/boring-math-pythagorean-triples/>
+    recursive-functions <https://grscheller.github.io/boring-math-recursive-functions/>
+    special-functions <https://grscheller.github.io/boring-math-special-functions/>
 
 .. toctree::
-    :caption: Boring Math Projects
-    :maxdepth: 2
+    :caption: Boring Math
+    :hidden:
 
-    projects/index
+    development

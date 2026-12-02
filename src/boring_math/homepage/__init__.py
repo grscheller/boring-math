@@ -1,4 +1,4 @@
-# Copyright 2024-2016 Geoffrey R. Scheller
+# Copyright 2016-2026 Geoffrey R. Scheller
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -17,10 +17,11 @@ Daddy's Boring Math Projects
 ============================
 
 The `boring-math PyPI project
-<https://pypi.org/project/boring-math/>`_ 
+<https://pypi.org/project/boring-math/>`_
 is a support component of my Boring Math hobby projects.
 
 - Claims the boring-math name on PyPI for the overall effort
+- Provides integration tests for the Boring Math projects
 - PyPI project for the boring-math homepage on GitHub pages
 - Homepage provides links to the
 

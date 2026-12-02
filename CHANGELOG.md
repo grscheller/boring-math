@@ -14,7 +14,18 @@ semantic versioning, the release string for pythonic-fp changes when
 
 ## Important Milestones
 
-### 2026-09-13 - Major Paradigm shift, PyPI release 3.0.0
+### PyPI Release 5.0.0 - 2026-12-02
+
+Modeled boring-math homepage and integration tests after what
+was done for pythonic-fp. Intend to backport several improvements
+back to pythonic-fp. Removed redundancies and made graphviz dependency
+graph much more useful and discoverable.
+
+Used Claude Opus 5.5 to help with the graphviz dependency graph and
+to generate patch sets for making the pythonic-fp inspired homepage
+changes.
+
+### PyPI release 3.0.0, Major Paradigm shift - 2026-09-13
 
 Transitioned the management of my virtual environments from pyenv to uv.
 Unlike pyenv, which is shell based, uv is project based. I can treat the
@@ -23,7 +34,7 @@ projects with regards to calculating their dependencies. With uv there
 is no need to have coordinated releases of known consistent versions of
 the projects.
 
-### 2026-04-02 - Sphinx autosummary boring-math-special-functions example
+### Sphinx autosummary boring-math-special-functions example - 2026-04-02
 
 Two new example branches created.
 
@@ -34,20 +45,20 @@ Two new example branches created.
   - working auto-module example
   - just gives function signatures, looses docstring info
 
-### 2026-03-24 - PyPI Boring Math release 2.2.0
+### PyPI Boring Math release 2.2.0 - 2026-03-24
 
 Released boring-math.special-functions PyPI release 4.0.0.
 
 - minor tweaks to Boring Math homepage.
 
-### 2026-03-03 - Updated docs and homepage.
+### Updated docs and homepage - 2026-03-03
 
 For boring-math-special-functions release 3.0.0
 
 - better trig function names
 - no longer have to :no-index: trig modules
 
-### 2026-03-02 - Updated docs and homepage.
+### Updated docs and homepage - 2026-03-02
 
 For boring-math-special-functions release 2.0.0
 
@@ -64,24 +75,24 @@ coordinated Releases.
 boring-math-abstract-algebra/src 0.1.0 -> 2.1.0
 boring-math-number-theory/src 2.0.0 -> 2.0.1
 
-### 2025-12-02 - PYPI Boring Math Release 2.1.0
+### PYPI Boring Math Release 2.1.0 - 2025-12-02
 
 Initial released project boring-math-abstract-algebra 0.1.0 to PyPI.
 
-### 2025-12-05 - Update
+### Update - 2025-12-05
 
 Began work on boring-math-abstract-algebra tentative PyPI 1.1.0 version.
 
-### 2025-10-18 - Update
+### Update - 2025-10-18
 
 Plumbed in boring-math-abstract-algebra docs and integrated into
 homepage.
 
-### 2025-10-12 - PyPI Boring Math release 2.0.1
+### PyPI Boring Math release 2.0.1 - 2025-10-12
 
 Minor homepage consistency changes with Pythonic FP.
 
-### 2025-10-11 - PyPI Boring Math release 2.0.0
+### PyPI Boring Math release 2.0.0 - 2025-10-11
 
 Decided to make this a consistent coordinated release anyway. I want to
 get the documentation in a more or less final structural form so that I
@@ -99,31 +110,31 @@ First release boring-math-special-functions (still empty shell - patch bump)
 | boring-math-recursive-functions | 1.0.0 |
 | boring-math-special-functions | 0.1.0 |
 
-### 2025-10-09 - PyPI Boring Math release 1.2.1
+### PyPI Boring Math release 1.2.1 - 2025-10-09
 
 Updated for boring-math-pythagorean-triples 1.8.3
 
 In retrospect, last version bump boring-math should
 have been 1.2.0 and not the 1.1.4 version.
       
-### 2025-10-09 - PyPI Boring Math release 1.1.4
+### PyPI Boring Math release 1.1.4 - 2025-10-09
 
 - released boring-math-combinatorics 2.0.0
 - released boring-math-number-theory 2.0.0
 
-### 2025-10-09 - Split up boring-math-integer-math
+### Split up boring-math-integer-math - 2025-10-09
 
 Deprecating boring-math-integer-math, split it into 2 PyPI projects.
 
 - boring-math-combinatorics
 - boring-math-number-theory
 
-### 2025-10-05 - Converted from Piccolo to Furo Theme
+### Converted from Piccolo to Furo Theme - 2025-10-05
 
 Furo a bit old school, but very readable. Some tweaking will be needed.
 
 
-### 2025-10-04 - Finished initial Sphinx migration
+### Finished initial Sphinx migration - 2025-10-04
 
 Things are good enough content-wise until I do some real work.
 
@@ -137,7 +148,7 @@ TODO:
     - maximum readability for your content.
     - ability to easily customize colors and fonts using modern CSS variables. 
 
-### 2025-09-29 - Redoing infrastructure
+### Redoing infrastructure - 2025-09-29 
 
 Redoing entire project's infrastructure along the lines of `pythonic-fp`.
 
@@ -153,7 +164,7 @@ Redoing entire project's infrastructure along the lines of `pythonic-fp`.
   - both configured to use GitHub Actions
   - quite a bit of thrashing to get things straightened out
 
-### 2025-08-04 - PyPI Boring Math release 1.1.3
+### PyPI Boring Math release 1.1.3 - 2025-08-04
 
 I created a separate CHANGELOG for the `boring_math.special_functions`
 package. It is in Markdown format. The entire Boring Math effort and
@@ -182,21 +193,21 @@ Here is what got installed when I downloaded boring-math namespace packages.
     pythonic-fp-singletons                1.0.0
 ```
 
-### 2025-08-04 - PyPI releases boring-math & boring-math-integer-math
+### PyPI releases boring-math & boring-math-integer-math - 2025-08-04
 
 Released boring-math 1.1.2 & boring-math-integer-math 0.8.1. Using these
 two to iron out the release process. Still need to bootstrap Sphinx
 documentation. As I correct problems with these, I update the rest of
 the boring math repos.
 
-### 2025-07-30 - changing namespace to boring-math
+### changing namespace to boring-math - 2025-07-30
 
 The boring-math name is not claimed on PyPI. I set up a stub project
 under that name like I did with pythonic-fp. I will also move the
 recursive-functions project to it. The other 3 will have to wait until
 I deploy the next parallel release of my pythonic-fp PyPI projects.
 
-### 2025-07-14 - pythonic-fp migration complete
+### pythonic-fp migration complete - 2025-07-14 
 
 Migration complete, all dtools PyPI projects and corresponding GitHub
 repos have been archived. 
@@ -210,15 +221,17 @@ Latest PyPI Releases for
 
 Also got rid of links to the old grscheller.bm documentation.
 
-### 2025-07-13 - pythonic-fp migration
+### pythonic-fp migration - 2025-07-13
 
 Migrating dependencies from dtools to pythonic-fp PyPI namespace. Once
 completed, I plan to archive my PyPI and GitHub dtools namespace repos.
 
-### 2025-04-22 - Renamed repo
+### Renamed repo - 2025-04-22
 
-This project is a collection of PyPI namespace projects all under the `bm`
-namespace name. Did not realize at the time that the `bm` name was already
+This project is a collection of PyPI namespace projects all under
+the `bm` namespace name.
+
+Future self: Did not realize at the time that the `bm` name was already
 taken on PyPI.
 
 - renamed `grscheller/boring-math-docs` GitHub repo to `grscheller/bm-docs` 
@@ -226,4 +239,3 @@ taken on PyPI.
 - is not associated with
   - either the `https://pypi.org/project/bm` PyPI project
   - or the `https://github.com/cym13/bookmark` GitHub repo
-

@@ -1,25 +1,25 @@
 # Makefile for Sphinx overarching documentation
-#
 
-# You can set these variables from the command line, and also
-# from the environment for the first two.
-SPHINXOPTS    ?=
-SPHINXBUILD   ?= sphinx-build
-SOURCEDIR     = source
-BUILDDIR      = build
+# Source of truth - what is in pyproject.toml should agree
+# with with this. Also floors need to be added to pyproject.toml
+# after a top level release starting the next rolling release.
 
-STATICDIR     = source/_static
-TEMPLATEDIR   = source/_templates
+SPHINXOPTS ?= -W
+SPHINXBUILD ?= sphinx-build
 
-# Put it first so that "make" without argument is like "make help".
+# Give build info if "make" without arguments is given
 help:
-	@"$(SPHINXBUILD)" -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS)
+	@echo To build homepage: uv run make homepage
+
+homepage:
+	@rm -rf build
+	@command -v $(SPHINXBUILD) >/dev/null 2>&1 || { \
+	    echo 'Error: $(SPHINXBUILD) not found.'; echo; \
+	    $(MAKE) --no-print-directory help; exit 1; }
+	@$(SPHINXBUILD) -b html source build $(SPHINXOPTS)
 
 clean:
-	rm -rf "$(BUILDDIR)"
+	@rm -rf build
+	@echo Removed all doc build artifacts.
 
-.PHONY: help clean Makefile
-
-# Catch-all target: route all unknown targets to Sphinx
-%: Makefile
-	@"$(SPHINXBUILD)" -M $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS)
+.PHONY: help clean homepage
