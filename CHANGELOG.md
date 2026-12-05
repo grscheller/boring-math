@@ -1,20 +1,27 @@
 # CHANGELOG
 
+PyPI **boring-math** projects.
+
 Daddy's boring math projects. Mathematical hobby projects. All done
 under the Python boring_math namespace.
 
 ## Release versioning
 
 Unlike the PyPI projects that make up Boring Math, which use strict
-semantic versioning, the release string for pythonic-fp changes when
+semantic versioning, the release string for `pythonic-fp` changes when
 
-- **major:** for paradigm shifts
-- **minor:** homepage changes, additional integration tests
-- **patch:** typos, git/pypi thrashing, pure eye-candy
+- **MAJOR:** a new rolling release series starts (formally paradigm shifts)
+- **MINOR:** api additions, homepage changes, additional integration tests
+- **PATCH:** typos, git/pypi thrashing, pure eye-candy/wordsmithing
+
+The boring -math version `5.0.0` coordinated release will mark the first
+rolling release in a series of rolling releases. The projects will
+use `>=5.x.y` lower caps and will be capped at `<6`. Major releases will
+be opportunities for API changes.
 
 ## Important Milestones
 
-### PyPI Release 5.0.0 - 2026-12-02
+### PyPI Release 5.0.0 - 2026-12-04
 
 Modeled boring-math homepage and integration tests after what
 was done for pythonic-fp. Intend to backport several improvements
