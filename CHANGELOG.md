@@ -8,11 +8,18 @@ under the Python boring_math namespace.
 ## Release versioning
 
 Unlike the PyPI projects that make up Boring Math, which use strict
-semantic versioning, the release string for `boring-math` changes when
+semantic versioning, the release string for the overall `boring-math`
+effort changes when
 
 - **MAJOR:** a new rolling release series starts (formally paradigm shifts)
 - **MINOR:** api additions, homepage changes, additional integration tests
-- **PATCH:** typos, git/pypi thrashing, pure eye-candy/wordsmithing
+- **PATCH:** typos, git/pypi thrashing, major eye-candy or wordsmithing
+
+The pythonic-fp version `5.0.0` coordinated release will mark the first
+rolling release in a series of rolling releases. Each series will have
+the same major number, say `x`. Each Pythonic FP project will have a its
+own lower cap of`>=x.y.z` and an upper cap of `<(x+1)`. Major releases
+will be opportunities for API changes.
 
 The boring -math version `5.0.0` coordinated release will mark the first
 rolling release in a series of rolling releases. The projects will
