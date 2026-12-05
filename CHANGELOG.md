@@ -8,7 +8,7 @@ under the Python boring_math namespace.
 ## Release versioning
 
 Unlike the PyPI projects that make up Boring Math, which use strict
-semantic versioning, the release string for `pythonic-fp` changes when
+semantic versioning, the release string for `boring-math` changes when
 
 - **MAJOR:** a new rolling release series starts (formally paradigm shifts)
 - **MINOR:** api additions, homepage changes, additional integration tests
