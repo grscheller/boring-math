@@ -28,6 +28,14 @@ be opportunities for API changes.
 
 ## Important Milestones
 
+### PyPI Release 5.1.0 - 2026-12-07
+
+Publish boring-math-abstract-algebra version 5.1.0 fixing two bugs and
+ensuring algebra elements are hashable and can be used in sets.
+
+`BaseSet` and `BaseElement` are no longer implementation details.
+
+
 ### PyPI Release 5.0.0 - 2026-12-04
 
 Modeled boring-math homepage and integration tests after what
