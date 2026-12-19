@@ -28,6 +28,14 @@ be opportunities for API changes.
 
 ## Important Milestones
 
+### PyPI Release 5.1.1 - 2026-12-19
+
+Removed `releases.rst` from the docs for all boring-math projects except
+for boring-math-abstract-algebra. That was done on the previous release.
+
+Redundant with the PyPI release history and an ongoing maintenance
+burden. No API changes for any of the projects.
+
 ### PyPI Release 5.1.0 - 2026-12-07
 
 Publish boring-math-abstract-algebra version 5.1.0 fixing two bugs and
