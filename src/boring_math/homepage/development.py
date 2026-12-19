@@ -159,4 +159,25 @@ To view the Boring Math homepage locally,
   - from the docs/ directory: ``$ python -m http.server 8080 -d build``
   - go to in browser: ``http://localhost:8080/``
 
+Publishing on PyPI
+------------------
+
+Let's say we want to publish boring-math-combinatorics on PyPI.
+
+- Make sure you are on the main branch, all PyPI releases are
+  pushed from there.
+- Update pyproject.toml to the next release, say version `5.0.1`.
+- Update docs/Makefile to the current `5.0.1` release and the
+  previous `5.0.0` release.
+- Update CHANGELOG.md
+- Then from a shell (Fish used below)
+
+.. code-block:: console
+
+   $ uv lock --upgrade
+   $ uv run --group test pytest
+   $ rm -rf dist; and uv build; and uv publish dist/boring_math_combinatorics-5.0.1*
+   $ git commit  # usually commit message based on CHANGELOG.md
+   $ git tag -s v5.0.1 -m 'boring-math-combinatorics 5.0.1'; and git push --atomic --follow-tags origin main
+
 """
